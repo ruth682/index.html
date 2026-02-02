@@ -1,0 +1,91 @@
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portal</title>
+
+    <!-- CSS -->
+    <style>
+        body {
+            background-color: #9ba39e;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            border: 2px solid #333;
+            padding: 20px;
+            width: 600px;
+            background-color: #ffffff;
+            text-align: center;
+        }
+
+        h1 {
+            color: #e22a2a;
+            font-size: 36px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Student Portal</h1>
+
+        <p>
+            The Student Portal is an online platform designed to help students access course information,
+            complete registrations effectively
+        </p>
+
+        <h2>Available Courses</h2>
+        <ul>
+            <li>Computer Science</li>
+            <li>procurement</li>
+            <li>education</li>
+            <li>finance</li>
+        </ul>
+
+        <h2>Student Registration Steps</h2>
+        <ol>
+            <li>Visit the Student Portal</li>
+            <li>Create a student account</li>
+            <li>Fill in personal and academic details</li>
+            <li>Submit the  form</li>
+        </ol>
+
+        <button onclick="checkEligibility()">Check Eligibility</button>
+
+        <p id="result"></p>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        function checkEligibility() {
+            let age = prompt("Please enter your age:");
+            age = Number(age);
+
+            if (age >= 18) {
+                document.getElementById("result").innerText =
+                    "You are eligible to register";
+            } else {
+                document.getElementById("result").innerText =
+                    "You are not eligible to register";
+            }
+        }
+    </script>
+
+</body>
+</html>
